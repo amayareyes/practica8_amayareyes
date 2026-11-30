@@ -34,7 +34,7 @@ import {
   services,
   whatsappUrl,
 } from "@/lib/clinic";
-import physiotherapy from "@/assets/physiotherapy.jpg";
+import rehabilitationPhoto from "@/assets/clinic-rehabilitation.png.asset.json";
 import cuceiLogo from "@/assets/cucei-logo.png";
 
 const description =
@@ -203,15 +203,16 @@ function Index() {
       </header>
       <main id="contenido" className="pt-[86px] max-md:pt-[76px]">
         <section id="inicio" className="hero">
-          <img
-            src={physiotherapy}
-            className="hero-photo"
-            alt="Imagen ilustrativa de una sesión de fisioterapia y movilidad de rodilla"
-            width={1920}
-            height={1088}
-            fetchPriority="high"
-          />
-          <div className="hero-wash" />
+          <div className="hero-photo-card">
+            <img
+              src={rehabilitationPhoto.url}
+              className="hero-photo"
+              alt="Área de rehabilitación del consultorio LTF Nancy Reyes M"
+              width={960}
+              height={1280}
+              fetchPriority="high"
+            />
+          </div>
           <div className="page-container hero-content">
             <div className="hero-label">
               <span className="size-1.5 rounded-full bg-primary" />

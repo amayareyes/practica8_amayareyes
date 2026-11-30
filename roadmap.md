@@ -4,3 +4,4 @@
 - [x] Comprobar móvil, escritorio y pruebas de validación.
 - [x] Preparar configuración estática para Vercel; publicación externa no ejecutada.
 - [x] Incorporar el logotipo solicitado en el footer conservando su proporción.
+- [x] Reemplazar la imagen principal por la foto real en una tarjeta vertical y comprobar su presentación en computadora y celular.

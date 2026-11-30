@@ -238,22 +238,31 @@ html {
   overflow: hidden;
   background: var(--muted);
 }
-.hero-photo {
+.hero-photo-card {
   position: absolute;
-  inset: 0;
+  top: 50%;
+  right: max(40px, calc((100% - 1180px) / 2));
+  width: min(36%, 390px);
+  aspect-ratio: 3 / 4;
+  transform: translateY(-50%);
+  overflow: hidden;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  background: var(--background);
+}
+.hero-photo {
+  display: block;
   height: 100%;
   width: 100%;
   object-fit: cover;
   object-position: center;
 }
-.hero-wash {
-  position: absolute;
-  inset: 0;
-  background: var(--hero-wash);
-}
 .hero-content {
   position: relative;
   padding-block: 64px 72px;
+}
+.hero-content > * {
+  max-width: 52%;
 }
 .hero-title {
   font-size: 52px;
@@ -421,6 +430,9 @@ textarea.form-control {
   .hero-note {
     right: 24px;
   }
+  .hero-photo-card {
+    right: 24px;
+  }
 }
 @media (max-width: 767px) {
   html {
@@ -439,17 +451,24 @@ textarea.form-control {
     min-height: auto;
     display: block;
   }
-  .hero-photo {
+  .hero-photo-card {
     position: relative;
-    display: block;
-    height: 200px;
-    object-position: 73% center;
+    top: auto;
+    right: auto;
+    transform: none;
+    width: min(320px, calc(100% - 40px));
+    margin: 24px auto 0;
   }
-  .hero-wash {
-    display: none;
+  .hero-photo {
+    display: block;
+    height: 100%;
+    object-position: center;
   }
   .hero-content {
     padding-block: 25px 30px;
+  }
+  .hero-content > * {
+    max-width: 100%;
   }
   .hero-title {
     font-size: 32px;
