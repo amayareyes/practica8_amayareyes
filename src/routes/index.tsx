@@ -34,7 +34,6 @@ import {
   services,
   whatsappUrl,
 } from "@/lib/clinic";
-import rehabilitationPhoto from "@/assets/clinic-rehabilitation.png.asset.json";
 import cuceiLogo from "@/assets/cucei-logo.png";
 
 const description =
@@ -205,7 +204,7 @@ function Index() {
         <section id="inicio" className="hero">
           <div className="hero-photo-card">
             <img
-              src={rehabilitationPhoto.url}
+              src="/hero.jpg"
               className="hero-photo"
               alt="Área de rehabilitación del consultorio LTF Nancy Reyes M"
               width={960}
