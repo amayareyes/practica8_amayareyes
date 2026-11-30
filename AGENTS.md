@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Keep this clinic site as one index route with in-page anchors because the requested experience is explicitly a single scrolling page.
+- Keep appointment validation and WhatsApp message construction in a browser-safe shared module so the rules can be tested without sending messages or storing personal data.
+- Prerender the public index route and deploy only its static client output to Vercel because the application requires no backend.
+- Store theme colors, typography, shadows and reusable presentation styles in the global design system; use Button variants for interactions to maintain consistent styling.
+- Keep clinic photography replaceable through an asset import and preserve institutional logos with object-contain to avoid distortion.
+- Bundle an optimized proportion-preserving institutional logo for static exports because external hosts have no Lovable asset proxy.

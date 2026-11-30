@@ -16,12 +16,18 @@ const buttonVariants = cva(
         secondary: "bg-secondary text-secondary-foreground shadow-sm hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
+        clinic: "bg-primary text-primary-foreground shadow-soft hover:bg-primary/90",
+        whatsapp: "bg-whatsapp text-whatsapp-foreground shadow-float hover:bg-whatsapp/90",
+        clinicOutline: "border border-primary/30 bg-background/80 text-primary hover:bg-secondary",
+        service: "text-primary hover:text-primary/80 justify-start p-0 shadow-none",
       },
       size: {
         default: "h-9 px-4 py-2",
         sm: "h-8 rounded-md px-3 text-xs",
         lg: "h-10 rounded-md px-8",
         icon: "h-9 w-9",
+        appointment: "h-12 px-6 text-xs rounded-md",
+        floating: "h-14 w-14 rounded-full [&_svg]:size-6",
       },
     },
     defaultVariants: {
