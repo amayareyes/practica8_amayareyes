@@ -22,3 +22,4 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+Práctica 8 de Desarrollo de Aplicaciones Web en la Nube y Móviles, CUCEI. Autora: Amaya Itzel Reyes Nuñez.
